@@ -1,0 +1,51 @@
+.header {
+  display: grid;
+  grid-template-columns: 100px 1fr 140px;
+  align-items: center;
+  padding: 15px 25px;
+  background: #ffffff;
+  border-bottom: 2px solid #dcdcdc;
+}
+
+.header-left {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.logo {
+  width: 75px;
+  height: auto;
+}
+
+.header-center {
+  text-align: center;
+}
+
+.header-center h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #0d47a1;
+}
+
+.header-center h1 {
+  margin: 5px 0;
+  font-size: 34px;
+  color: #0d47a1;
+}
+
+.header-center p {
+  margin: 0;
+  font-size: 18px;
+  color: #666;
+}
+
+.header-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.date {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
